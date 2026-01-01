@@ -1,0 +1,227 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f5f5;
+  font-family: "Kanit";
+}
+
+body.dark {
+  background: #1e1e1e;
+  color: #fff;
+}
+
+.app {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.search-border {
+  border-color: #6C63FF;
+  border-radius: 5px;
+}
+
+.controls input {
+  flex: 1;
+  padding: 8px;
+  font-family: "inter";
+}
+
+.controls button {
+  padding: 8px 12px;
+  cursor: pointer;
+  background-color: #6C63FF;
+  border-radius: 5px;
+}
+
+.controls .active {
+  background: #6C63FF;
+  color: #fff;
+  border-color: #6C63FF;
+  border-radius: 5px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  padding: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.icon-btn img {
+  width: 18px;
+  height: 18px;
+}
+
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.empty {
+  text-align: center;
+  margin-top: 40px;
+  display: none;
+}
+
+.add-btn {
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 24px;
+  border: none;
+  background: #6c63ff;
+  color: white;
+  cursor: pointer;
+}
+
+.new-note-text {
+  width: 100%;
+  padding: 8px;
+  font-family: "inter";
+  margin-top: 10px;
+  border-color: #6C63FF;
+  border-radius: 5px;
+  color: #C3C1E5;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  width: 500px;
+  height: 289px;
+  margin-bottom: 250px;
+  justify-content: center;
+}
+
+body.dark .modal-content {
+  background: #2b2b2b;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 100px;
+}
+
+.title-newnote {
+  text-align: center;
+}
+
+.cancelBtn {
+    background: #ffffff;
+    color: #6C63FF;
+    border-color: #6C63FF;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "kanit";
+    font-weight: 500;
+}
+
+.applyBtn {
+    background: #6C63FF;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "kanit";
+    font-weight: 500;
+}
+
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 6px;
+  border-bottom: 1px solid #cfcfff;
+}
+
+li span {
+  flex: 1;
+  font-size: 18px;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: #b3b3b3;
+}
+
+li input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #6C63FF;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  opacity: 0;
+}
+
+li:hover .actions {
+  opacity: 1;
+}
+
+.actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #999;
+}
+
+.actions button:hover {
+  color: #6C63FF;
+}
+
+
